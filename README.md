@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/jiangye1314-opc-skill-badge.png)](https://mseep.ai/app/jiangye1314-opc-skill)
+
 # OPC Skill 新手导航
 
 OPC Skill 是一套面向 AI 一人公司（One-Person Company）新手的执行型 Agent Skill 包。它不是课程目录，而是帮你在不同阶段快速判断：现在该读哪个 skill、做什么动作、产出什么结果、何时继续或停止。
