@@ -70,6 +70,7 @@ description: 100-day profit blueprint for AI One-Person Company (OPC) startups. 
 | 工具 | 用途 | 位置 |
 |------|------|------|
 | 百日计划表 | 按周拆解和复盘 | [assets/toolkit-09-100-day-plan.md](assets/toolkit-09-100-day-plan.md) |
+| 首单视频交付验收表 | Week 8–10 记录交付规格、原任务与返工 | [assets/video-pilot-handoff.md](assets/video-pilot-handoff.md) |
 | 赛道自评打分表 | 选择最值得验证的方向 | [../opc-strategy/assets/toolkit-01-niche-evaluation.md](../opc-strategy/assets/toolkit-01-niche-evaluation.md) |
 | MVP检查清单 | 验证期任务管理 | [../opc-strategy/assets/toolkit-02-mvp-checklist.md](../opc-strategy/assets/toolkit-02-mvp-checklist.md) |
 | 成本追踪表 | 月度支出监控 | [../opc-techstack/assets/toolkit-07-cost-tracker.md](../opc-techstack/assets/toolkit-07-cost-tracker.md) |
